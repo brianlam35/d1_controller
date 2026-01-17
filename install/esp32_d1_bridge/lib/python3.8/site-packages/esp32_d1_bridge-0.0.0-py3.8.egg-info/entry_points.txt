@@ -1,0 +1,3 @@
+[console_scripts]
+serial_to_jointstate = esp32_d1_bridge.serial_to_jointstate:main
+

@@ -1,0 +1,3 @@
+[console_scripts]
+jointstate_to_armcmd = esp32_arm_bridge.jointstate_to_armcmd:main
+

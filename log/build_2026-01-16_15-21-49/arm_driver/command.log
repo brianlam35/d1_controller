@@ -1,0 +1,6 @@
+Invoking command in '/home/unitree/d1_controller/build/arm_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/d1_controller/src/arm_driver -DCMAKE_INSTALL_PREFIX=/home/unitree/d1_controller/install/arm_driver
+Invoked command in '/home/unitree/d1_controller/build/arm_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/d1_controller/src/arm_driver -DCMAKE_INSTALL_PREFIX=/home/unitree/d1_controller/install/arm_driver
+Invoking command in '/home/unitree/d1_controller/build/arm_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/d1_controller/build/arm_driver -- -j4 -l4
+Invoked command in '/home/unitree/d1_controller/build/arm_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/d1_controller/build/arm_driver -- -j4 -l4
+Invoking command in '/home/unitree/d1_controller/build/arm_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/d1_controller/build/arm_driver
+Invoked command in '/home/unitree/d1_controller/build/arm_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/d1_controller/build/arm_driver

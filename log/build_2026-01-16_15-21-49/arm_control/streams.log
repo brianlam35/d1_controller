@@ -1,0 +1,44 @@
+[3.797s] Invoking command in '/home/unitree/d1_controller/src/arm_control': PYTHONPATH=/home/unitree/d1_controller/build/arm_control/prefix_override:/home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/arm_control build --build-base /home/unitree/d1_controller/build/arm_control/build install --record /home/unitree/d1_controller/build/arm_control/install.log --install-scripts $base/lib/arm_control --single-version-externally-managed
+[4.238s] running egg_info
+[4.239s] creating ../../build/arm_control/arm_control.egg-info
+[4.240s] writing ../../build/arm_control/arm_control.egg-info/PKG-INFO
+[4.240s] writing dependency_links to ../../build/arm_control/arm_control.egg-info/dependency_links.txt
+[4.240s] writing entry points to ../../build/arm_control/arm_control.egg-info/entry_points.txt
+[4.241s] writing requirements to ../../build/arm_control/arm_control.egg-info/requires.txt
+[4.241s] writing top-level names to ../../build/arm_control/arm_control.egg-info/top_level.txt
+[4.245s] writing manifest file '../../build/arm_control/arm_control.egg-info/SOURCES.txt'
+[4.307s] reading manifest file '../../build/arm_control/arm_control.egg-info/SOURCES.txt'
+[4.308s] writing manifest file '../../build/arm_control/arm_control.egg-info/SOURCES.txt'
+[4.309s] running build
+[4.309s] running build_py
+[4.309s] creating /home/unitree/d1_controller/build/arm_control/build
+[4.309s] creating /home/unitree/d1_controller/build/arm_control/build/lib
+[4.309s] creating /home/unitree/d1_controller/build/arm_control/build/lib/arm_control
+[4.310s] copying arm_control/arm_node.py -> /home/unitree/d1_controller/build/arm_control/build/lib/arm_control
+[4.310s] copying arm_control/ik_solver.py -> /home/unitree/d1_controller/build/arm_control/build/lib/arm_control
+[4.310s] copying arm_control/__init__.py -> /home/unitree/d1_controller/build/arm_control/build/lib/arm_control
+[4.310s] running install
+[4.312s] running install_lib
+[4.314s] creating /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control
+[4.315s] copying /home/unitree/d1_controller/build/arm_control/build/lib/arm_control/arm_node.py -> /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control
+[4.315s] copying /home/unitree/d1_controller/build/arm_control/build/lib/arm_control/ik_solver.py -> /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control
+[4.315s] copying /home/unitree/d1_controller/build/arm_control/build/lib/arm_control/__init__.py -> /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control
+[4.316s] byte-compiling /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control/arm_node.py to arm_node.cpython-38.pyc
+[4.320s] byte-compiling /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control/ik_solver.py to ik_solver.cpython-38.pyc
+[4.321s] byte-compiling /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control/__init__.py to __init__.cpython-38.pyc
+[4.321s] running install_data
+[4.322s] creating /home/unitree/d1_controller/install/arm_control/share/ament_index
+[4.323s] creating /home/unitree/d1_controller/install/arm_control/share/ament_index/resource_index
+[4.323s] creating /home/unitree/d1_controller/install/arm_control/share/ament_index/resource_index/packages
+[4.323s] copying resource/arm_control -> /home/unitree/d1_controller/install/arm_control/share/ament_index/resource_index/packages
+[4.323s] copying package.xml -> /home/unitree/d1_controller/install/arm_control/share/arm_control
+[4.324s] creating /home/unitree/d1_controller/install/arm_control/share/arm_control/launch
+[4.324s] creating /home/unitree/d1_controller/install/arm_control/share/arm_control/urdf
+[4.324s] copying urdf/d1.urdf -> /home/unitree/d1_controller/install/arm_control/share/arm_control/urdf
+[4.324s] running install_egg_info
+[4.327s] Copying ../../build/arm_control/arm_control.egg-info to /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control-0.0.0-py3.8.egg-info
+[4.329s] running install_scripts
+[4.368s] Installing arm_node script to /home/unitree/d1_controller/install/arm_control/lib/arm_control
+[4.368s] Installing servo_driver script to /home/unitree/d1_controller/install/arm_control/lib/arm_control
+[4.369s] writing list of installed files to '/home/unitree/d1_controller/build/arm_control/install.log'
+[4.440s] Invoked command in '/home/unitree/d1_controller/src/arm_control' returned '0': PYTHONPATH=/home/unitree/d1_controller/build/arm_control/prefix_override:/home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/arm_control build --build-base /home/unitree/d1_controller/build/arm_control/build install --record /home/unitree/d1_controller/build/arm_control/install.log --install-scripts $base/lib/arm_control --single-version-externally-managed

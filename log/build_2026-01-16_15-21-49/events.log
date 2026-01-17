@@ -1,0 +1,401 @@
+[0.000000] (-) TimerEvent: {}
+[0.000639] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.000831] (arm_driver) JobQueued: {'identifier': 'arm_driver', 'dependencies': OrderedDict()}
+[0.001245] (esp32_d1_bridge) JobQueued: {'identifier': 'esp32_d1_bridge', 'dependencies': OrderedDict()}
+[0.001538] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.099611] (-) TimerEvent: {}
+[0.200389] (-) TimerEvent: {}
+[0.300903] (-) TimerEvent: {}
+[0.401643] (-) TimerEvent: {}
+[0.421246] (arm_driver) JobStarted: {'identifier': 'arm_driver'}
+[0.501773] (-) TimerEvent: {}
+[0.602603] (-) TimerEvent: {}
+[0.703417] (-) TimerEvent: {}
+[0.752738] (esp32_d1_bridge) JobStarted: {'identifier': 'esp32_d1_bridge'}
+[0.803671] (-) TimerEvent: {}
+[0.904736] (-) TimerEvent: {}
+[1.005863] (-) TimerEvent: {}
+[1.106686] (-) TimerEvent: {}
+[1.207526] (-) TimerEvent: {}
+[1.308250] (-) TimerEvent: {}
+[1.408850] (-) TimerEvent: {}
+[1.509432] (-) TimerEvent: {}
+[1.609990] (-) TimerEvent: {}
+[1.710674] (-) TimerEvent: {}
+[1.811799] (-) TimerEvent: {}
+[1.912602] (-) TimerEvent: {}
+[1.943581] (arm_driver) JobProgress: {'identifier': 'arm_driver', 'progress': 'cmake'}
+[1.944781] (arm_driver) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/d1_controller/src/arm_driver', '-DCMAKE_INSTALL_PREFIX=/home/unitree/d1_controller/install/arm_driver'], 'cwd': '/home/unitree/d1_controller/build/arm_driver', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '2686'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/d1_controller/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2530'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:64582'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/2721,unix/ubuntu:/tmp/.ICE-unix/2721'), ('INVOCATION_ID', '88ab136a751b46b2a099b52ed0db406f'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/79e19454_a47e_41c0_8d60_2bea77576641'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.78'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/d1_controller/build/arm_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[2.012869] (-) TimerEvent: {}
+[2.113684] (-) TimerEvent: {}
+[2.138189] (arm_driver) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[2.213838] (-) TimerEvent: {}
+[2.281096] (arm_driver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[2.292205] (arm_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[2.313969] (-) TimerEvent: {}
+[2.414784] (-) TimerEvent: {}
+[2.427727] (arm_driver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[2.429618] (arm_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.514918] (-) TimerEvent: {}
+[2.564277] (arm_driver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.581556] (arm_driver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.582586] (arm_driver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.587253] (arm_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[2.615028] (-) TimerEvent: {}
+[2.716110] (-) TimerEvent: {}
+[2.731795] (arm_driver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[2.733700] (arm_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.816481] (-) TimerEvent: {}
+[2.884781] (arm_driver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.902944] (arm_driver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.903796] (arm_driver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.915466] (arm_driver) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[2.916457] (-) TimerEvent: {}
+[2.967966] (arm_driver) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[2.968548] (arm_driver) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.016713] (-) TimerEvent: {}
+[3.117441] (-) TimerEvent: {}
+[3.218167] (-) TimerEvent: {}
+[3.319111] (-) TimerEvent: {}
+[3.400991] (arm_driver) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[3.419245] (-) TimerEvent: {}
+[3.500145] (arm_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.515391] (arm_driver) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[3.519358] (-) TimerEvent: {}
+[3.620224] (-) TimerEvent: {}
+[3.709208] (arm_driver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[3.720363] (-) TimerEvent: {}
+[3.771585] (arm_driver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[3.793845] (arm_control) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'egg_info', '--egg-base', '../../build/arm_control', 'build', '--build-base', '/home/unitree/d1_controller/build/arm_control/build', 'install', '--record', '/home/unitree/d1_controller/build/arm_control/install.log', '--install-scripts', '$base/lib/arm_control', '--single-version-externally-managed'], 'cwd': '/home/unitree/d1_controller/src/arm_control', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'unitree', 'SSH_AGENT_PID': '2686', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib', 'HOME': '/home/unitree', 'CYCLONEDDS_URI': '/home/unitree/cyclonedds_ws/cyclonedds.xml', 'OLDPWD': '/home/unitree/d1_controller/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2530', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/unitree/cyclonedds_ws/install', 'ROS_DISTRO': 'foxy', 'LOGNAME': 'unitree', 'JOURNAL_STREAM': '7:64582', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'unitree', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2721,unix/ubuntu:/tmp/.ICE-unix/2721', 'INVOCATION_ID': '88ab136a751b46b2a099b52ed0db406f', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/79e19454_a47e_41c0_8d60_2bea77576641', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.78', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/unitree/d1_controller/build/arm_control', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/unitree/d1_controller/build/arm_control/prefix_override:/home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages', 'COLCON': '1', 'VTE_VERSION': '6003', 'CMAKE_PREFIX_PATH': '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds'}, 'shell': False}
+[3.803072] (esp32_d1_bridge) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'egg_info', '--egg-base', '../../build/esp32_d1_bridge', 'build', '--build-base', '/home/unitree/d1_controller/build/esp32_d1_bridge/build', 'install', '--record', '/home/unitree/d1_controller/build/esp32_d1_bridge/install.log', '--install-scripts', '$base/lib/esp32_d1_bridge', '--single-version-externally-managed'], 'cwd': '/home/unitree/d1_controller/src/esp32_d1_bridge', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'unitree', 'SSH_AGENT_PID': '2686', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib', 'HOME': '/home/unitree', 'CYCLONEDDS_URI': '/home/unitree/cyclonedds_ws/cyclonedds.xml', 'OLDPWD': '/home/unitree/d1_controller/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2530', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/unitree/cyclonedds_ws/install', 'ROS_DISTRO': 'foxy', 'LOGNAME': 'unitree', 'JOURNAL_STREAM': '7:64582', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'unitree', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/2721,unix/ubuntu:/tmp/.ICE-unix/2721', 'INVOCATION_ID': '88ab136a751b46b2a099b52ed0db406f', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/79e19454_a47e_41c0_8d60_2bea77576641', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.78', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/unitree/d1_controller/build/esp32_d1_bridge', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/unitree/d1_controller/build/esp32_d1_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages', 'COLCON': '1', 'VTE_VERSION': '6003', 'CMAKE_PREFIX_PATH': '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds'}, 'shell': False}
+[3.820515] (-) TimerEvent: {}
+[3.921200] (-) TimerEvent: {}
+[3.936980] (arm_driver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.021341] (-) TimerEvent: {}
+[4.049617] (arm_driver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[4.055282] (arm_driver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[4.057794] (arm_driver) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.121486] (-) TimerEvent: {}
+[4.201883] (arm_driver) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.202404] (arm_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.221628] (-) TimerEvent: {}
+[4.239759] (arm_control) StdoutLine: {'line': b'running egg_info\n'}
+[4.240800] (arm_control) StdoutLine: {'line': b'creating ../../build/arm_control/arm_control.egg-info\n'}
+[4.241161] (arm_control) StdoutLine: {'line': b'writing ../../build/arm_control/arm_control.egg-info/PKG-INFO\n'}
+[4.241707] (arm_control) StdoutLine: {'line': b'writing dependency_links to ../../build/arm_control/arm_control.egg-info/dependency_links.txt\n'}
+[4.241999] (arm_control) StdoutLine: {'line': b'writing entry points to ../../build/arm_control/arm_control.egg-info/entry_points.txt\n'}
+[4.242209] (arm_control) StdoutLine: {'line': b'writing requirements to ../../build/arm_control/arm_control.egg-info/requires.txt\n'}
+[4.242457] (arm_control) StdoutLine: {'line': b'writing top-level names to ../../build/arm_control/arm_control.egg-info/top_level.txt\n'}
+[4.246497] (arm_control) StdoutLine: {'line': b"writing manifest file '../../build/arm_control/arm_control.egg-info/SOURCES.txt'\n"}
+[4.254204] (esp32_d1_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[4.255678] (esp32_d1_bridge) StdoutLine: {'line': b'writing ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/PKG-INFO\n'}
+[4.256441] (esp32_d1_bridge) StdoutLine: {'line': b'writing dependency_links to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/dependency_links.txt\n'}
+[4.256825] (esp32_d1_bridge) StdoutLine: {'line': b'writing entry points to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/entry_points.txt\n'}
+[4.257263] (esp32_d1_bridge) StdoutLine: {'line': b'writing requirements to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/requires.txt\n'}
+[4.257532] (esp32_d1_bridge) StdoutLine: {'line': b'writing top-level names to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/top_level.txt\n'}
+[4.308371] (arm_control) StdoutLine: {'line': b"reading manifest file '../../build/arm_control/arm_control.egg-info/SOURCES.txt'\n"}
+[4.309676] (arm_control) StdoutLine: {'line': b"writing manifest file '../../build/arm_control/arm_control.egg-info/SOURCES.txt'\n"}
+[4.310064] (arm_control) StdoutLine: {'line': b'running build\n'}
+[4.310265] (arm_control) StdoutLine: {'line': b'running build_py\n'}
+[4.310529] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/build/arm_control/build\n'}
+[4.310708] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/build/arm_control/build/lib\n'}
+[4.310836] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/build/arm_control/build/lib/arm_control\n'}
+[4.311096] (arm_control) StdoutLine: {'line': b'copying arm_control/arm_node.py -> /home/unitree/d1_controller/build/arm_control/build/lib/arm_control\n'}
+[4.311311] (arm_control) StdoutLine: {'line': b'copying arm_control/ik_solver.py -> /home/unitree/d1_controller/build/arm_control/build/lib/arm_control\n'}
+[4.311673] (arm_control) StdoutLine: {'line': b'copying arm_control/__init__.py -> /home/unitree/d1_controller/build/arm_control/build/lib/arm_control\n'}
+[4.312035] (arm_control) StdoutLine: {'line': b'running install\n'}
+[4.313753] (arm_control) StdoutLine: {'line': b'running install_lib\n'}
+[4.315840] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control\n'}
+[4.316190] (arm_control) StdoutLine: {'line': b'copying /home/unitree/d1_controller/build/arm_control/build/lib/arm_control/arm_node.py -> /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control\n'}
+[4.316426] (arm_control) StdoutLine: {'line': b'copying /home/unitree/d1_controller/build/arm_control/build/lib/arm_control/ik_solver.py -> /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control\n'}
+[4.316633] (arm_control) StdoutLine: {'line': b'copying /home/unitree/d1_controller/build/arm_control/build/lib/arm_control/__init__.py -> /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control\n'}
+[4.317586] (arm_control) StdoutLine: {'line': b'byte-compiling /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control/arm_node.py to arm_node.cpython-38.pyc\n'}
+[4.321364] (arm_control) StdoutLine: {'line': b'byte-compiling /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control/ik_solver.py to ik_solver.cpython-38.pyc\n'}
+[4.321664] (-) TimerEvent: {}
+[4.321934] (esp32_d1_bridge) StdoutLine: {'line': b"reading manifest file '../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/SOURCES.txt'\n"}
+[4.322191] (arm_control) StdoutLine: {'line': b'byte-compiling /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control/__init__.py to __init__.cpython-38.pyc\n'}
+[4.322437] (arm_control) StdoutLine: {'line': b'running install_data\n'}
+[4.323544] (esp32_d1_bridge) StdoutLine: {'line': b"writing manifest file '../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/SOURCES.txt'\n"}
+[4.323916] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/install/arm_control/share/ament_index\n'}
+[4.324164] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/install/arm_control/share/ament_index/resource_index\n'}
+[4.324430] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/install/arm_control/share/ament_index/resource_index/packages\n'}
+[4.324660] (arm_control) StdoutLine: {'line': b'copying resource/arm_control -> /home/unitree/d1_controller/install/arm_control/share/ament_index/resource_index/packages\n'}
+[4.324846] (arm_control) StdoutLine: {'line': b'copying package.xml -> /home/unitree/d1_controller/install/arm_control/share/arm_control\n'}
+[4.324971] (esp32_d1_bridge) StdoutLine: {'line': b'running build\n'}
+[4.325101] (esp32_d1_bridge) StdoutLine: {'line': b'running build_py\n'}
+[4.325291] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/install/arm_control/share/arm_control/launch\n'}
+[4.325414] (arm_control) StdoutLine: {'line': b'creating /home/unitree/d1_controller/install/arm_control/share/arm_control/urdf\n'}
+[4.325533] (arm_control) StdoutLine: {'line': b'copying urdf/d1.urdf -> /home/unitree/d1_controller/install/arm_control/share/arm_control/urdf\n'}
+[4.325649] (arm_control) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.325846] (esp32_d1_bridge) StdoutLine: {'line': b'running install\n'}
+[4.327742] (esp32_d1_bridge) StdoutLine: {'line': b'running install_lib\n'}
+[4.328740] (arm_control) StdoutLine: {'line': b'Copying ../../build/arm_control/arm_control.egg-info to /home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages/arm_control-0.0.0-py3.8.egg-info\n'}
+[4.330759] (arm_control) StdoutLine: {'line': b'running install_scripts\n'}
+[4.331400] (esp32_d1_bridge) StdoutLine: {'line': b'running install_data\n'}
+[4.332789] (esp32_d1_bridge) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.336521] (esp32_d1_bridge) StdoutLine: {'line': b"removing '/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages/esp32_d1_bridge-0.0.0-py3.8.egg-info' (and everything under it)\n"}
+[4.337251] (esp32_d1_bridge) StdoutLine: {'line': b'Copying ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info to /home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages/esp32_d1_bridge-0.0.0-py3.8.egg-info\n'}
+[4.339409] (esp32_d1_bridge) StdoutLine: {'line': b'running install_scripts\n'}
+[4.345631] (arm_driver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[4.355272] (arm_driver) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[4.369102] (arm_control) StdoutLine: {'line': b'Installing arm_node script to /home/unitree/d1_controller/install/arm_control/lib/arm_control\n'}
+[4.369675] (arm_control) StdoutLine: {'line': b'Installing servo_driver script to /home/unitree/d1_controller/install/arm_control/lib/arm_control\n'}
+[4.370127] (arm_control) StdoutLine: {'line': b"writing list of installed files to '/home/unitree/d1_controller/build/arm_control/install.log'\n"}
+[4.378860] (esp32_d1_bridge) StdoutLine: {'line': b'Installing serial_to_jointstate script to /home/unitree/d1_controller/install/esp32_d1_bridge/lib/esp32_d1_bridge\n'}
+[4.379856] (esp32_d1_bridge) StdoutLine: {'line': b"writing list of installed files to '/home/unitree/d1_controller/build/esp32_d1_bridge/install.log'\n"}
+[4.421917] (-) TimerEvent: {}
+[4.441649] (arm_control) CommandEnded: {'returncode': 0}
+[4.471101] (arm_driver) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[4.472514] (arm_driver) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[4.522250] (-) TimerEvent: {}
+[4.605462] (arm_driver) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[4.607338] (arm_driver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.622539] (-) TimerEvent: {}
+[4.720293] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 0}
+[4.722232] (esp32_d1_bridge) CommandEnded: {'returncode': 0}
+[4.722954] (-) TimerEvent: {}
+[4.823526] (-) TimerEvent: {}
+[4.881612] (arm_driver) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[4.923824] (-) TimerEvent: {}
+[4.980099] (esp32_d1_bridge) JobEnded: {'identifier': 'esp32_d1_bridge', 'rc': 0}
+[5.023949] (-) TimerEvent: {}
+[5.124447] (-) TimerEvent: {}
+[5.201560] (arm_driver) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.223812] (arm_driver) StdoutLine: {'line': b'-- Generating done\n'}
+[5.224506] (-) TimerEvent: {}
+[5.231926] (arm_driver) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/d1_controller/build/arm_driver\n'}
+[5.250706] (arm_driver) CommandEnded: {'returncode': 0}
+[5.253098] (arm_driver) JobProgress: {'identifier': 'arm_driver', 'progress': 'build'}
+[5.255058] (arm_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/d1_controller/build/arm_driver', '--', '-j4', '-l4'], 'cwd': '/home/unitree/d1_controller/build/arm_driver', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '2686'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/d1_controller/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2530'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:64582'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/2721,unix/ubuntu:/tmp/.ICE-unix/2721'), ('INVOCATION_ID', '88ab136a751b46b2a099b52ed0db406f'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/79e19454_a47e_41c0_8d60_2bea77576641'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.78'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/d1_controller/build/arm_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[5.324754] (-) TimerEvent: {}
+[5.340524] (arm_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target d1_wrapper\x1b[0m\n'}
+[5.373137] (arm_driver) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/d1_wrapper.dir/src/D1Wrapper.cpp.o\x1b[0m\n'}
+[5.373652] (arm_driver) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/d1_wrapper.dir/home/unitree/106a_final/src/d1_sdk/src/msg/PubServoInfo_.cpp.o\x1b[0m\n'}
+[5.374010] (arm_driver) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/d1_wrapper.dir/home/unitree/106a_final/src/d1_sdk/src/msg/ArmString_.cpp.o\x1b[0m\n'}
+[5.424914] (-) TimerEvent: {}
+[5.525635] (-) TimerEvent: {}
+[5.626478] (-) TimerEvent: {}
+[5.727316] (-) TimerEvent: {}
+[5.828303] (-) TimerEvent: {}
+[5.929070] (-) TimerEvent: {}
+[6.029850] (-) TimerEvent: {}
+[6.130616] (-) TimerEvent: {}
+[6.231503] (-) TimerEvent: {}
+[6.332244] (-) TimerEvent: {}
+[6.433016] (-) TimerEvent: {}
+[6.533788] (-) TimerEvent: {}
+[6.634556] (-) TimerEvent: {}
+[6.735577] (-) TimerEvent: {}
+[6.836288] (-) TimerEvent: {}
+[6.936991] (-) TimerEvent: {}
+[7.037680] (-) TimerEvent: {}
+[7.138382] (-) TimerEvent: {}
+[7.239140] (-) TimerEvent: {}
+[7.339840] (-) TimerEvent: {}
+[7.440531] (-) TimerEvent: {}
+[7.541217] (-) TimerEvent: {}
+[7.641894] (-) TimerEvent: {}
+[7.742584] (-) TimerEvent: {}
+[7.843294] (-) TimerEvent: {}
+[7.943992] (-) TimerEvent: {}
+[8.044683] (-) TimerEvent: {}
+[8.145365] (-) TimerEvent: {}
+[8.246054] (-) TimerEvent: {}
+[8.346742] (-) TimerEvent: {}
+[8.447513] (-) TimerEvent: {}
+[8.548206] (-) TimerEvent: {}
+[8.648899] (-) TimerEvent: {}
+[8.749595] (-) TimerEvent: {}
+[8.850289] (-) TimerEvent: {}
+[8.950996] (-) TimerEvent: {}
+[9.051680] (-) TimerEvent: {}
+[9.152380] (-) TimerEvent: {}
+[9.253074] (-) TimerEvent: {}
+[9.353768] (-) TimerEvent: {}
+[9.454465] (-) TimerEvent: {}
+[9.555179] (-) TimerEvent: {}
+[9.655866] (-) TimerEvent: {}
+[9.756548] (-) TimerEvent: {}
+[9.857238] (-) TimerEvent: {}
+[9.957929] (-) TimerEvent: {}
+[10.058576] (-) TimerEvent: {}
+[10.159264] (-) TimerEvent: {}
+[10.259942] (-) TimerEvent: {}
+[10.360615] (-) TimerEvent: {}
+[10.461326] (-) TimerEvent: {}
+[10.562005] (-) TimerEvent: {}
+[10.662675] (-) TimerEvent: {}
+[10.763349] (-) TimerEvent: {}
+[10.864034] (-) TimerEvent: {}
+[10.964693] (-) TimerEvent: {}
+[11.065355] (-) TimerEvent: {}
+[11.166016] (-) TimerEvent: {}
+[11.266664] (-) TimerEvent: {}
+[11.367339] (-) TimerEvent: {}
+[11.467993] (-) TimerEvent: {}
+[11.568664] (-) TimerEvent: {}
+[11.669331] (-) TimerEvent: {}
+[11.769995] (-) TimerEvent: {}
+[11.870696] (-) TimerEvent: {}
+[11.971385] (-) TimerEvent: {}
+[12.072042] (-) TimerEvent: {}
+[12.172733] (-) TimerEvent: {}
+[12.199426] (arm_driver) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX static library libd1_wrapper.a\x1b[0m\n'}
+[12.272934] (-) TimerEvent: {}
+[12.301123] (arm_driver) StdoutLine: {'line': b'[ 66%] Built target d1_wrapper\n'}
+[12.322433] (arm_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target servo_driver\x1b[0m\n'}
+[12.373028] (-) TimerEvent: {}
+[12.446702] (arm_driver) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/servo_driver.dir/src/servo_driver.cpp.o\x1b[0m\n'}
+[12.473207] (-) TimerEvent: {}
+[12.573868] (-) TimerEvent: {}
+[12.674532] (-) TimerEvent: {}
+[12.775240] (-) TimerEvent: {}
+[12.875928] (-) TimerEvent: {}
+[12.976622] (-) TimerEvent: {}
+[13.077320] (-) TimerEvent: {}
+[13.178022] (-) TimerEvent: {}
+[13.278727] (-) TimerEvent: {}
+[13.379442] (-) TimerEvent: {}
+[13.480557] (-) TimerEvent: {}
+[13.581261] (-) TimerEvent: {}
+[13.681950] (-) TimerEvent: {}
+[13.782655] (-) TimerEvent: {}
+[13.883383] (-) TimerEvent: {}
+[13.984087] (-) TimerEvent: {}
+[14.084786] (-) TimerEvent: {}
+[14.185484] (-) TimerEvent: {}
+[14.286195] (-) TimerEvent: {}
+[14.386922] (-) TimerEvent: {}
+[14.487604] (-) TimerEvent: {}
+[14.588291] (-) TimerEvent: {}
+[14.688974] (-) TimerEvent: {}
+[14.789666] (-) TimerEvent: {}
+[14.890347] (-) TimerEvent: {}
+[14.991051] (-) TimerEvent: {}
+[15.091758] (-) TimerEvent: {}
+[15.192472] (-) TimerEvent: {}
+[15.293190] (-) TimerEvent: {}
+[15.393900] (-) TimerEvent: {}
+[15.494603] (-) TimerEvent: {}
+[15.595310] (-) TimerEvent: {}
+[15.695988] (-) TimerEvent: {}
+[15.796691] (-) TimerEvent: {}
+[15.897399] (-) TimerEvent: {}
+[15.998096] (-) TimerEvent: {}
+[16.098788] (-) TimerEvent: {}
+[16.199529] (-) TimerEvent: {}
+[16.300214] (-) TimerEvent: {}
+[16.400894] (-) TimerEvent: {}
+[16.501587] (-) TimerEvent: {}
+[16.602277] (-) TimerEvent: {}
+[16.702988] (-) TimerEvent: {}
+[16.803673] (-) TimerEvent: {}
+[16.904354] (-) TimerEvent: {}
+[17.005030] (-) TimerEvent: {}
+[17.105704] (-) TimerEvent: {}
+[17.206379] (-) TimerEvent: {}
+[17.307049] (-) TimerEvent: {}
+[17.407727] (-) TimerEvent: {}
+[17.508401] (-) TimerEvent: {}
+[17.609083] (-) TimerEvent: {}
+[17.709762] (-) TimerEvent: {}
+[17.810431] (-) TimerEvent: {}
+[17.911118] (-) TimerEvent: {}
+[18.011796] (-) TimerEvent: {}
+[18.112463] (-) TimerEvent: {}
+[18.213137] (-) TimerEvent: {}
+[18.313802] (-) TimerEvent: {}
+[18.414477] (-) TimerEvent: {}
+[18.515200] (-) TimerEvent: {}
+[18.615881] (-) TimerEvent: {}
+[18.716569] (-) TimerEvent: {}
+[18.817253] (-) TimerEvent: {}
+[18.917985] (-) TimerEvent: {}
+[19.018632] (-) TimerEvent: {}
+[19.119305] (-) TimerEvent: {}
+[19.219953] (-) TimerEvent: {}
+[19.320597] (-) TimerEvent: {}
+[19.421246] (-) TimerEvent: {}
+[19.521905] (-) TimerEvent: {}
+[19.622553] (-) TimerEvent: {}
+[19.723225] (-) TimerEvent: {}
+[19.823879] (-) TimerEvent: {}
+[19.924544] (-) TimerEvent: {}
+[20.025195] (-) TimerEvent: {}
+[20.125850] (-) TimerEvent: {}
+[20.226493] (-) TimerEvent: {}
+[20.327164] (-) TimerEvent: {}
+[20.427821] (-) TimerEvent: {}
+[20.528469] (-) TimerEvent: {}
+[20.629076] (-) TimerEvent: {}
+[20.729731] (-) TimerEvent: {}
+[20.830425] (-) TimerEvent: {}
+[20.931134] (-) TimerEvent: {}
+[21.031846] (-) TimerEvent: {}
+[21.132585] (-) TimerEvent: {}
+[21.233321] (-) TimerEvent: {}
+[21.333974] (-) TimerEvent: {}
+[21.434619] (-) TimerEvent: {}
+[21.535263] (-) TimerEvent: {}
+[21.635868] (-) TimerEvent: {}
+[21.736498] (-) TimerEvent: {}
+[21.837145] (-) TimerEvent: {}
+[21.937782] (-) TimerEvent: {}
+[22.038443] (-) TimerEvent: {}
+[22.139108] (-) TimerEvent: {}
+[22.239752] (-) TimerEvent: {}
+[22.340391] (-) TimerEvent: {}
+[22.441040] (-) TimerEvent: {}
+[22.541693] (-) TimerEvent: {}
+[22.642346] (-) TimerEvent: {}
+[22.743024] (-) TimerEvent: {}
+[22.843692] (-) TimerEvent: {}
+[22.944367] (-) TimerEvent: {}
+[23.045050] (-) TimerEvent: {}
+[23.145772] (-) TimerEvent: {}
+[23.170107] (arm_driver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable servo_driver\x1b[0m\n'}
+[23.245950] (-) TimerEvent: {}
+[23.346670] (-) TimerEvent: {}
+[23.447417] (-) TimerEvent: {}
+[23.548136] (-) TimerEvent: {}
+[23.648876] (-) TimerEvent: {}
+[23.749509] (-) TimerEvent: {}
+[23.850151] (-) TimerEvent: {}
+[23.950819] (-) TimerEvent: {}
+[24.051561] (-) TimerEvent: {}
+[24.152274] (-) TimerEvent: {}
+[24.252939] (-) TimerEvent: {}
+[24.267067] (arm_driver) StdoutLine: {'line': b'[100%] Built target servo_driver\n'}
+[24.291237] (arm_driver) CommandEnded: {'returncode': 0}
+[24.293862] (arm_driver) JobProgress: {'identifier': 'arm_driver', 'progress': 'install'}
+[24.317441] (arm_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/d1_controller/build/arm_driver'], 'cwd': '/home/unitree/d1_controller/build/arm_driver', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '2686'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/d1_controller/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2530'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JOURNAL_STREAM', '7:64582'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/2721,unix/ubuntu:/tmp/.ICE-unix/2721'), ('INVOCATION_ID', '88ab136a751b46b2a099b52ed0db406f'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/79e19454_a47e_41c0_8d60_2bea77576641'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.78'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/unitree/d1_controller/build/arm_driver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('CMAKE_PREFIX_PATH', '/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy')]), 'shell': False}
+[24.340276] (arm_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.340782] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/lib/arm_driver/servo_driver\n'}
+[24.349873] (arm_driver) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/d1_controller/install/arm_driver/lib/arm_driver/servo_driver" to ""\n'}
+[24.350136] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/launch\n'}
+[24.350550] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/launch/arm_driver.launch.py\n'}
+[24.351186] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/ament_index/resource_index/package_run_dependencies/arm_driver\n'}
+[24.351549] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/ament_index/resource_index/parent_prefix_path/arm_driver\n'}
+[24.351886] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/environment/ament_prefix_path.sh\n'}
+[24.352149] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/environment/ament_prefix_path.dsv\n'}
+[24.352414] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/environment/path.sh\n'}
+[24.352680] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/environment/path.dsv\n'}
+[24.352940] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/local_setup.bash\n'}
+[24.353064] (-) TimerEvent: {}
+[24.353383] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/local_setup.sh\n'}
+[24.353566] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/local_setup.zsh\n'}
+[24.353736] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/local_setup.dsv\n'}
+[24.353964] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.dsv\n'}
+[24.354287] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/ament_index/resource_index/packages/arm_driver\n'}
+[24.354585] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/cmake/arm_driverConfig.cmake\n'}
+[24.354771] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/cmake/arm_driverConfig-version.cmake\n'}
+[24.355031] (arm_driver) StdoutLine: {'line': b'-- Installing: /home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.xml\n'}
+[24.359158] (arm_driver) CommandEnded: {'returncode': 0}
+[24.453200] (-) TimerEvent: {}
+[24.553967] (-) TimerEvent: {}
+[24.654829] (-) TimerEvent: {}
+[24.755933] (-) TimerEvent: {}
+[24.856702] (-) TimerEvent: {}
+[24.956327] (arm_driver) JobEnded: {'identifier': 'arm_driver', 'rc': 0}
+[24.957975] (-) TimerEvent: {}
+[24.958159] (-) EventReactorShutdown: {}

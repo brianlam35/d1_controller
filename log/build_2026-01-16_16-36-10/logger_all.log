@@ -1,0 +1,295 @@
+[4.475s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build'][0m
+[4.476s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff9f2100a0>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=4, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff9f2100a0>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff9f0557f0>)[0m
+[4.943s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[4.943s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[4.943s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[4.943s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[4.943s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[4.944s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[4.944s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/unitree/d1_controller'
+[4.944s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[4.944s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[4.944s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[4.944s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[4.944s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[4.944s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[4.945s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[4.945s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[4.945s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[4.965s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[4.965s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[4.965s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[4.965s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[4.965s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[4.966s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[4.966s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[4.966s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[4.966s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[4.966s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[4.967s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[4.967s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[4.967s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[4.967s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[4.967s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[4.967s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[4.968s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extensions ['ignore', 'ignore_ament_install']
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extension 'ignore'
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extension 'ignore_ament_install'
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extensions ['colcon_pkg']
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extension 'colcon_pkg'
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extensions ['colcon_meta']
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extension 'colcon_meta'
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extensions ['ros']
+[4.969s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_control) by extension 'ros'
+[4.976s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/arm_control' with type 'ros.ament_python' and name 'arm_control'[0m
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extensions ['ignore', 'ignore_ament_install']
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extension 'ignore'
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extension 'ignore_ament_install'
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extensions ['colcon_pkg']
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extension 'colcon_pkg'
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extensions ['colcon_meta']
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extension 'colcon_meta'
+[4.977s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extensions ['ros']
+[4.978s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/arm_driver) by extension 'ros'
+[4.979s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/arm_driver' with type 'ros.ament_cmake' and name 'arm_driver'[0m
+[4.979s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/d1_sdk) by extensions ['ignore', 'ignore_ament_install']
+[4.979s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/d1_sdk) by extension 'ignore'
+[4.979s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/d1_sdk) ignored
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extensions ['ignore', 'ignore_ament_install']
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extension 'ignore'
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extension 'ignore_ament_install'
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extensions ['colcon_pkg']
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extension 'colcon_pkg'
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extensions ['colcon_meta']
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extension 'colcon_meta'
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extensions ['ros']
+[4.980s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_arm_bridge) by extension 'ros'
+[4.981s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/esp32_arm_bridge' with type 'ros.ament_python' and name 'esp32_arm_bridge'[0m
+[4.981s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extensions ['ignore', 'ignore_ament_install']
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extension 'ignore'
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extension 'ignore_ament_install'
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extensions ['colcon_pkg']
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extension 'colcon_pkg'
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extensions ['colcon_meta']
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extension 'colcon_meta'
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extensions ['ros']
+[4.982s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/esp32_d1_bridge) by extension 'ros'
+[5.008s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/esp32_d1_bridge' with type 'ros.ament_python' and name 'esp32_d1_bridge'[0m
+[5.008s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[5.008s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[5.008s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[5.008s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[5.008s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[5.442s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[5.442s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[5.605s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 4 installed packages in /home/unitree/d1_controller/install[0m
+[5.686s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 2 installed packages in /home/unitree/cyclonedds_ws/install[0m
+[5.767s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 292 installed packages in /opt/ros/foxy[0m
+[5.770s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[6.045s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'cmake_args' from command line to 'None'
+[6.045s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'cmake_target' from command line to 'None'
+[6.045s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.045s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'cmake_clean_cache' from command line to 'False'
+[6.045s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'cmake_clean_first' from command line to 'False'
+[6.045s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'cmake_force_configure' from command line to 'False'
+[6.046s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'ament_cmake_args' from command line to 'None'
+[6.046s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'catkin_cmake_args' from command line to 'None'
+[6.046s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.046s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'arm_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/unitree/d1_controller/build/arm_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/unitree/d1_controller/install/arm_control', 'merge_install': False, 'path': '/home/unitree/d1_controller/src/arm_control', 'symlink_install': False, 'test_result_base': None}[0m
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'cmake_args' from command line to 'None'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'cmake_target' from command line to 'None'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'cmake_clean_first' from command line to 'False'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'cmake_force_configure' from command line to 'False'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'ament_cmake_args' from command line to 'None'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'arm_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.126s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'arm_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/unitree/d1_controller/build/arm_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/unitree/d1_controller/install/arm_driver', 'merge_install': False, 'path': '/home/unitree/d1_controller/src/arm_driver', 'symlink_install': False, 'test_result_base': None}[0m
+[6.206s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'cmake_args' from command line to 'None'
+[6.206s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'cmake_target' from command line to 'None'
+[6.206s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.206s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[6.206s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[6.206s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[6.206s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[6.207s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[6.207s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_arm_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.207s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'esp32_arm_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/unitree/d1_controller/build/esp32_arm_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/unitree/d1_controller/install/esp32_arm_bridge', 'merge_install': False, 'path': '/home/unitree/d1_controller/src/esp32_arm_bridge', 'symlink_install': False, 'test_result_base': None}[0m
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'cmake_args' from command line to 'None'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'cmake_target' from command line to 'None'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'esp32_d1_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.315s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'esp32_d1_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/unitree/d1_controller/build/esp32_d1_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/unitree/d1_controller/install/esp32_d1_bridge', 'merge_install': False, 'path': '/home/unitree/d1_controller/src/esp32_d1_bridge', 'symlink_install': False, 'test_result_base': None}[0m
+[6.397s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[6.479s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[6.479s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/home/unitree/d1_controller/src/arm_control' with build type 'ament_python'
+[6.480s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('arm_control', 'ament_prefix_path')
+[6.564s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[6.565s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_control/share/arm_control/hook/ament_prefix_path.ps1'
+[6.566s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/arm_control/share/arm_control/hook/ament_prefix_path.dsv'
+[6.567s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_control/share/arm_control/hook/ament_prefix_path.sh'
+[6.650s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.650s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[6.985s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/unitree/d1_controller/src/arm_driver' with build type 'ament_cmake'
+[6.986s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/unitree/d1_controller/src/arm_driver'
+[7.070s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.070s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[7.408s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/home/unitree/d1_controller/src/esp32_arm_bridge' with build type 'ament_python'
+[7.409s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('esp32_arm_bridge', 'ament_prefix_path')
+[7.493s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/hook/ament_prefix_path.ps1'
+[7.494s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/hook/ament_prefix_path.dsv'
+[7.495s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/hook/ament_prefix_path.sh'
+[7.576s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.577s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[7.913s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/home/unitree/d1_controller/src/esp32_d1_bridge' with build type 'ament_python'
+[7.913s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('esp32_d1_bridge', 'ament_prefix_path')
+[7.999s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/hook/ament_prefix_path.ps1'
+[8.000s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/hook/ament_prefix_path.dsv'
+[8.001s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/hook/ament_prefix_path.sh'
+[8.083s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.083s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[8.914s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/home/unitree/d1_controller/src/arm_control'
+[8.999s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.999s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[9.342s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/d1_controller/build/arm_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/d1_controller/install/esp32_arm_bridge:/home/unitree/d1_controller/install/esp32_d1_bridge:/home/unitree/d1_controller/install/arm_control:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/d1_controller/build/arm_driver -- -j4 -l4[0m
+[9.830s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/home/unitree/d1_controller/src/esp32_arm_bridge'
+[9.915s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.916s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[10.715s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/home/unitree/d1_controller/src/esp32_d1_bridge'
+[10.799s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.800s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[11.138s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/d1_controller/build/arm_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/d1_controller/install/esp32_arm_bridge:/home/unitree/d1_controller/install/esp32_d1_bridge:/home/unitree/d1_controller/install/arm_control:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/d1_controller/build/arm_driver -- -j4 -l4[0m
+[11.168s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/d1_controller/build/arm_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/d1_controller/install/esp32_arm_bridge:/home/unitree/d1_controller/install/esp32_d1_bridge:/home/unitree/d1_controller/install/arm_control:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/d1_controller/build/arm_driver[0m
+[11.205s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(arm_driver)
+[11.207s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/d1_controller/build/arm_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/unitree/d1_controller/install/esp32_arm_bridge:/home/unitree/d1_controller/install/esp32_d1_bridge:/home/unitree/d1_controller/install/arm_control:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/d1_controller/build/arm_driver[0m
+[11.308s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver' for CMake module files
+[11.309s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver' for CMake config files
+[11.310s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('arm_driver', 'cmake_prefix_path')
+[11.401s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/hook/cmake_prefix_path.ps1'
+[11.403s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/hook/cmake_prefix_path.dsv'
+[11.403s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/hook/cmake_prefix_path.sh'
+[11.405s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/lib'
+[11.405s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/bin'
+[11.406s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/lib/pkgconfig/arm_driver.pc'
+[11.406s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/lib/python3.8/site-packages'
+[11.406s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/bin'
+[11.497s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.ps1'
+[11.499s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.dsv'
+[11.500s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.sh'
+[11.501s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.bash'
+[11.502s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.zsh'
+[11.504s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/unitree/d1_controller/install/arm_driver/share/colcon-core/packages/arm_driver)
+[11.597s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(arm_driver)
+[11.687s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver' for CMake module files
+[11.688s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver' for CMake config files
+[11.688s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('arm_driver', 'cmake_prefix_path')
+[11.778s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/hook/cmake_prefix_path.ps1'
+[11.779s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/hook/cmake_prefix_path.dsv'
+[11.780s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/hook/cmake_prefix_path.sh'
+[11.782s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/lib'
+[11.782s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/bin'
+[11.782s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/lib/pkgconfig/arm_driver.pc'
+[11.782s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/lib/python3.8/site-packages'
+[11.783s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_driver/bin'
+[11.926s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.ps1'
+[11.928s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.dsv'
+[11.929s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.sh'
+[11.930s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.bash'
+[11.932s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_driver/share/arm_driver/package.zsh'
+[11.933s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/unitree/d1_controller/install/arm_driver/share/colcon-core/packages/arm_driver)
+[12.191s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/d1_controller/src/esp32_d1_bridge': PYTHONPATH=/home/unitree/d1_controller/build/esp32_d1_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_d1_bridge build --build-base /home/unitree/d1_controller/build/esp32_d1_bridge/build install --record /home/unitree/d1_controller/build/esp32_d1_bridge/install.log --install-scripts $base/lib/esp32_d1_bridge --single-version-externally-managed[0m
+[12.212s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/d1_controller/src/esp32_arm_bridge': PYTHONPATH=/home/unitree/d1_controller/build/esp32_arm_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_arm_bridge build --build-base /home/unitree/d1_controller/build/esp32_arm_bridge/build install --record /home/unitree/d1_controller/build/esp32_arm_bridge/install.log --install-scripts $base/lib/esp32_arm_bridge --single-version-externally-managed[0m
+[12.259s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/d1_controller/src/arm_control': PYTHONPATH=/home/unitree/d1_controller/build/arm_control/prefix_override:/home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/arm_control build --build-base /home/unitree/d1_controller/build/arm_control/build install --record /home/unitree/d1_controller/build/arm_control/install.log --install-scripts $base/lib/arm_control --single-version-externally-managed[0m
+[12.846s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/d1_controller/src/esp32_d1_bridge' returned '0': PYTHONPATH=/home/unitree/d1_controller/build/esp32_d1_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_d1_bridge build --build-base /home/unitree/d1_controller/build/esp32_d1_bridge/build install --record /home/unitree/d1_controller/build/esp32_d1_bridge/install.log --install-scripts $base/lib/esp32_d1_bridge --single-version-externally-managed[0m
+[12.936s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_d1_bridge' for CMake module files
+[12.937s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_d1_bridge' for CMake config files
+[12.938s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_d1_bridge/lib'
+[12.938s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_d1_bridge/bin'
+[12.938s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_d1_bridge/lib/pkgconfig/esp32_d1_bridge.pc'
+[12.939s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages'
+[12.939s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('esp32_d1_bridge', 'pythonpath')
+[13.021s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/hook/pythonpath.ps1'
+[13.023s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/hook/pythonpath.dsv'
+[13.023s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/hook/pythonpath.sh'
+[13.024s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_d1_bridge/bin'
+[13.024s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(esp32_d1_bridge)
+[13.107s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/package.ps1'
+[13.108s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/package.dsv'
+[13.109s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/package.sh'
+[13.110s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/package.bash'
+[13.110s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_d1_bridge/share/esp32_d1_bridge/package.zsh'
+[13.111s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/unitree/d1_controller/install/esp32_d1_bridge/share/colcon-core/packages/esp32_d1_bridge)
+[13.114s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/d1_controller/src/esp32_arm_bridge' returned '0': PYTHONPATH=/home/unitree/d1_controller/build/esp32_arm_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_arm_bridge build --build-base /home/unitree/d1_controller/build/esp32_arm_bridge/build install --record /home/unitree/d1_controller/build/esp32_arm_bridge/install.log --install-scripts $base/lib/esp32_arm_bridge --single-version-externally-managed[0m
+[13.197s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_arm_bridge' for CMake module files
+[13.198s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_arm_bridge' for CMake config files
+[13.199s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_arm_bridge/lib'
+[13.199s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_arm_bridge/bin'
+[13.199s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_arm_bridge/lib/pkgconfig/esp32_arm_bridge.pc'
+[13.200s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages'
+[13.200s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('esp32_arm_bridge', 'pythonpath')
+[13.282s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/hook/pythonpath.ps1'
+[13.283s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/hook/pythonpath.dsv'
+[13.284s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/hook/pythonpath.sh'
+[13.285s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/esp32_arm_bridge/bin'
+[13.285s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(esp32_arm_bridge)
+[13.367s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/package.ps1'
+[13.369s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/package.dsv'
+[13.370s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/package.sh'
+[13.370s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/package.bash'
+[13.371s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/esp32_arm_bridge/share/esp32_arm_bridge/package.zsh'
+[13.372s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/unitree/d1_controller/install/esp32_arm_bridge/share/colcon-core/packages/esp32_arm_bridge)
+[13.374s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/d1_controller/src/arm_control' returned '0': PYTHONPATH=/home/unitree/d1_controller/build/arm_control/prefix_override:/home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/arm_control build --build-base /home/unitree/d1_controller/build/arm_control/build install --record /home/unitree/d1_controller/build/arm_control/install.log --install-scripts $base/lib/arm_control --single-version-externally-managed[0m
+[13.456s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_control' for CMake module files
+[13.456s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_control' for CMake config files
+[13.458s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_control/lib'
+[13.458s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_control/bin'
+[13.458s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_control/lib/pkgconfig/arm_control.pc'
+[13.458s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_control/lib/python3.8/site-packages'
+[13.459s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('arm_control', 'pythonpath')
+[13.540s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_control/share/arm_control/hook/pythonpath.ps1'
+[13.541s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/d1_controller/install/arm_control/share/arm_control/hook/pythonpath.dsv'
+[13.542s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/d1_controller/install/arm_control/share/arm_control/hook/pythonpath.sh'
+[13.543s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/d1_controller/install/arm_control/bin'
+[13.543s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(arm_control)
+[13.624s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_control/share/arm_control/package.ps1'
+[13.625s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/unitree/d1_controller/install/arm_control/share/arm_control/package.dsv'
+[13.626s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_control/share/arm_control/package.sh'
+[13.627s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_control/share/arm_control/package.bash'
+[13.627s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/d1_controller/install/arm_control/share/arm_control/package.zsh'
+[13.628s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/unitree/d1_controller/install/arm_control/share/colcon-core/packages/arm_control)
+[13.629s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[13.629s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[13.630s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[13.630s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[13.723s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[13.723s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[13.723s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[13.758s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[13.849s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/d1_controller/install/local_setup.ps1'
+[13.852s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/unitree/d1_controller/install/_local_setup_util_ps1.py'
+[13.854s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/d1_controller/install/setup.ps1'
+[13.944s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/d1_controller/install/local_setup.sh'
+[13.945s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/unitree/d1_controller/install/_local_setup_util_sh.py'
+[13.946s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/d1_controller/install/setup.sh'
+[14.032s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/d1_controller/install/local_setup.bash'
+[14.033s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/d1_controller/install/setup.bash'
+[14.121s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/d1_controller/install/local_setup.zsh'
+[14.122s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/d1_controller/install/setup.zsh'

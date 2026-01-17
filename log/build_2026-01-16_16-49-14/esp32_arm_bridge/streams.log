@@ -1,0 +1,24 @@
+[4.693s] Invoking command in '/home/unitree/d1_controller/src/esp32_arm_bridge': PYTHONPATH=/home/unitree/d1_controller/build/esp32_arm_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_arm_bridge build --build-base /home/unitree/d1_controller/build/esp32_arm_bridge/build install --record /home/unitree/d1_controller/build/esp32_arm_bridge/install.log --install-scripts $base/lib/esp32_arm_bridge --single-version-externally-managed
+[5.145s] running egg_info
+[5.149s] writing ../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info/PKG-INFO
+[5.149s] writing dependency_links to ../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info/dependency_links.txt
+[5.149s] writing entry points to ../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info/entry_points.txt
+[5.149s] writing requirements to ../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info/requires.txt
+[5.149s] writing top-level names to ../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info/top_level.txt
+[5.210s] reading manifest file '../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info/SOURCES.txt'
+[5.212s] writing manifest file '../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info/SOURCES.txt'
+[5.212s] running build
+[5.212s] running build_py
+[5.213s] copying esp32_arm_bridge/jointstate_to_armcmd.py -> /home/unitree/d1_controller/build/esp32_arm_bridge/build/lib/esp32_arm_bridge
+[5.213s] running install
+[5.215s] running install_lib
+[5.217s] copying /home/unitree/d1_controller/build/esp32_arm_bridge/build/lib/esp32_arm_bridge/jointstate_to_armcmd.py -> /home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages/esp32_arm_bridge
+[5.218s] byte-compiling /home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages/esp32_arm_bridge/jointstate_to_armcmd.py to jointstate_to_armcmd.cpython-38.pyc
+[5.221s] running install_data
+[5.222s] running install_egg_info
+[5.225s] removing '/home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages/esp32_arm_bridge-0.0.0-py3.8.egg-info' (and everything under it)
+[5.226s] Copying ../../build/esp32_arm_bridge/esp32_arm_bridge.egg-info to /home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages/esp32_arm_bridge-0.0.0-py3.8.egg-info
+[5.228s] running install_scripts
+[5.264s] Installing jointstate_to_armcmd script to /home/unitree/d1_controller/install/esp32_arm_bridge/lib/esp32_arm_bridge
+[5.265s] writing list of installed files to '/home/unitree/d1_controller/build/esp32_arm_bridge/install.log'
+[5.337s] Invoked command in '/home/unitree/d1_controller/src/esp32_arm_bridge' returned '0': PYTHONPATH=/home/unitree/d1_controller/build/esp32_arm_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_arm_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_arm_bridge build --build-base /home/unitree/d1_controller/build/esp32_arm_bridge/build install --record /home/unitree/d1_controller/build/esp32_arm_bridge/install.log --install-scripts $base/lib/esp32_arm_bridge --single-version-externally-managed

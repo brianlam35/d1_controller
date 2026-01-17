@@ -1,0 +1,21 @@
+[2.169s] Invoking command in '/home/unitree/d1_controller/src/esp32_d1_bridge': PYTHONPATH=/home/unitree/d1_controller/build/esp32_d1_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_d1_bridge build --build-base /home/unitree/d1_controller/build/esp32_d1_bridge/build install --record /home/unitree/d1_controller/build/esp32_d1_bridge/install.log --install-scripts $base/lib/esp32_d1_bridge --single-version-externally-managed
+[2.582s] running egg_info
+[2.583s] writing ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/PKG-INFO
+[2.583s] writing dependency_links to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/dependency_links.txt
+[2.584s] writing entry points to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/entry_points.txt
+[2.584s] writing requirements to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/requires.txt
+[2.584s] writing top-level names to ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/top_level.txt
+[2.642s] reading manifest file '../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/SOURCES.txt'
+[2.643s] writing manifest file '../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info/SOURCES.txt'
+[2.644s] running build
+[2.644s] running build_py
+[2.644s] running install
+[2.646s] running install_lib
+[2.648s] running install_data
+[2.649s] running install_egg_info
+[2.652s] removing '/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages/esp32_d1_bridge-0.0.0-py3.8.egg-info' (and everything under it)
+[2.653s] Copying ../../build/esp32_d1_bridge/esp32_d1_bridge.egg-info to /home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages/esp32_d1_bridge-0.0.0-py3.8.egg-info
+[2.655s] running install_scripts
+[2.688s] Installing serial_to_jointstate script to /home/unitree/d1_controller/install/esp32_d1_bridge/lib/esp32_d1_bridge
+[2.689s] writing list of installed files to '/home/unitree/d1_controller/build/esp32_d1_bridge/install.log'
+[2.744s] Invoked command in '/home/unitree/d1_controller/src/esp32_d1_bridge' returned '0': PYTHONPATH=/home/unitree/d1_controller/build/esp32_d1_bridge/prefix_override:/home/unitree/d1_controller/install/esp32_d1_bridge/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/esp32_d1_bridge build --build-base /home/unitree/d1_controller/build/esp32_d1_bridge/build install --record /home/unitree/d1_controller/build/esp32_d1_bridge/install.log --install-scripts $base/lib/esp32_d1_bridge --single-version-externally-managed
